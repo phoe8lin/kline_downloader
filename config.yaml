@@ -1,0 +1,40 @@
+# K线数据下载器配置文件
+
+# 代理设置
+proxy:
+  http: "http://127.0.0.1:7890"
+  https: "http://127.0.0.1:7890"
+
+# 支持的交易所配置
+exchanges:
+  binance:
+    name: "Binance"
+    spot_suffix: ""
+    futures_suffix: ""
+    spot_market_type: "spot"
+    futures_market_type: "future"
+    
+  okx:
+    name: "OKX"
+    spot_suffix: ""
+    futures_suffix: "-SWAP"
+    spot_market_type: "spot"
+    futures_market_type: "swap"
+    
+  bybit:
+    name: "Bybit"
+    spot_suffix: ""
+    futures_suffix: ""
+    spot_market_type: "spot"
+    futures_market_type: "linear"
+
+# 数据存储路径
+data_path: "./data"
+
+# 时区设置（所有时间将转换为此时区）
+timezone: "Asia/Shanghai"  # 北京时间 UTC+8
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "./logs/kline_downloader.log"
